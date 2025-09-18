@@ -1,0 +1,5 @@
+white-label-chat-backend/
+│
+├─ server.js           # Node.js backend proxy
+├─ package.json        # Node dependencies
+├─ README.md           # Instructions
